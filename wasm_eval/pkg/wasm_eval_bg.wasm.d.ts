@@ -1,0 +1,34 @@
+/* tslint:disable */
+/* eslint-disable */
+export const memory: WebAssembly.Memory;
+export const __wbg_inputfunction_free: (a: number, b: number) => void;
+export const inputfunction_eval: (a: number, b: number, c: number, d: number) => [number, number, number];
+export const inputfunction_new: (a: number, b: number, c: number, d: number) => [number, number, number];
+export const _critical_section_1_0_acquire: () => number;
+export const _critical_section_1_0_release: (a: number) => void;
+export const exp_rs_register_panic_handler: (a: number, b: number) => void;
+export const expr_batch_add_expression: (a: number, b: number, c: number) => void;
+export const expr_batch_add_expression_function: (a: number, b: number, c: number, d: number) => number;
+export const expr_batch_add_variable: (a: number, b: number, c: number, d: number) => void;
+export const expr_batch_arena_bytes: (a: number) => number;
+export const expr_batch_clear: (a: number) => number;
+export const expr_batch_evaluate: (a: number, b: number) => number;
+export const expr_batch_evaluate_ex: (a: number, b: number, c: number) => void;
+export const expr_batch_free: (a: number) => void;
+export const expr_batch_get_result: (a: number, b: number) => number;
+export const expr_batch_is_valid: (a: number, b: number) => void;
+export const expr_batch_new: (a: number) => number;
+export const expr_batch_remove_expression_function: (a: number, b: number) => number;
+export const expr_batch_set_variable: (a: number, b: number, c: number) => number;
+export const expr_context_add_function: (a: number, b: number, c: number, d: number) => number;
+export const expr_context_free: (a: number) => void;
+export const expr_context_get_native_function_name: (a: number, b: number, c: number, d: number) => number;
+export const expr_context_native_function_count: (a: number) => number;
+export const expr_context_new: () => number;
+export const expr_context_new_empty: () => number;
+export const expr_estimate_arena_size: (a: number, b: number, c: number, d: number) => number;
+export const __wbindgen_externrefs: WebAssembly.Table;
+export const __wbindgen_malloc: (a: number, b: number) => number;
+export const __wbindgen_realloc: (a: number, b: number, c: number, d: number) => number;
+export const __externref_table_dealloc: (a: number) => void;
+export const __wbindgen_start: () => void;

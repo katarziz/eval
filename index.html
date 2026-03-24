@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>EVAL webapp demo</title>
+  </head>
+  <body>
+    <h1>EVAL webapp demo</h1>
+    <p>Take a look at the <a href="https://github.com/katarziz/eval">code</a></p>
+    <input type="text" id="expression_input"/>
+    <button id="eval button">evaluate</button>
+    <p id="result"></p>
+
+    <script type="module">
+      import init, { InputFunction } from "./wasm_eval/pkg/wasm_eval.js";
+
+      async function main() {
+        await init();
+        const button = document.getElementById("eval button");
+        const result = document.getElementById("result")
+        button.onclick = () => {
+          const expression_string = document.querySelector("#expression_input").value;
+          const expression_variable = "x";
+          const user_fn = new InputFunction(expression_string, expression_variable);
+          const x1 = 1.0;
+          const x2 = 2.0;
+          const y1 = user_fn.eval(x1, expression_variable);
+          const y2 = user_fn.eval(x2, expression_variable);
+          result.innerText = "f(1.0) = " + y1 + "\nf(2.0) = " + y2;
+        }
+      }
+
+      main();
+    </script>
+  </body>
+</html>
